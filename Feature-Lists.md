@@ -17,7 +17,7 @@ Heroku is our cloud PAAS (platform as a service).
 
 # Messages
 ## Full CRUD Functionality
-* Users can send messages
-* Users can edit messages
-* Users can see messages from other people or themselves
-* Users can delete messages
+* Users can send messages in channels
+* Users can edit messages in channels
+* Users can see messages from other people or themselves in channels
+* Users can delete messages in channels
