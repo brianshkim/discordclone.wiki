@@ -38,6 +38,11 @@
 
 ***
 # **Channels**
+   * I should be able to see server channels
+   * I should be able to create server channels
+   * I should be able to edit my server channels
+   * I should be able to delete server channels
+
    * I should be able to see server messages
    * I should be able to delete my server messages
    * I should be able to edit my server messages
