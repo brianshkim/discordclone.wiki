@@ -32,22 +32,15 @@
 # **Servers**
 * As a logged in user:
    * I should be logged into my Home page which shows my server lists on the side navbar
-   * I should be able to join servers
+   * I should be able to create and join servers
       * I should be able to join server channels
+
+
+***
+# **Channels**
    * I should be able to see server messages
    * I should be able to delete my server messages
    * I should be able to edit my server messages
    * I should be able to post messages
 
-***
 
-# **Friend List**
-* As a logged in user, I should be able to see my list of friends.
-   * I should be able to click on a friend and message them
-   * I should be able to delete a friend
-
-
-***
-
-# **Search**
-* I want to be able to search my friends for a specific person
