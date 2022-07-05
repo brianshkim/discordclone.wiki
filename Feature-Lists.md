@@ -15,7 +15,7 @@ Heroku is our cloud PAAS (platform as a service).
 * Users can see their serverlist
 
 
-# Messages
+# Channels
 ## Full CRUD Functionality
 * Users can send messages in channels
 * Users can edit messages in channels
